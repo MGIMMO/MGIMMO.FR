@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Appartement T2 - LE BRUSC",
+    "price": "269 000 €",
+    "area": "36 m²",
+    "rooms": "2 pièces",
+    "bedrooms": "1 chambre",
+    "description": "LE BRUSC, SIX FOURS, T2 VUE MER IMPRENABLE PLAGE DU CROS, magnifique T2 vue mer entièrement rénové, face à la plage du Cros.",
+    "image": "property1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Appartement T2 - LE BRUSC",
+    "price": "319 000 €",
+    "area": "45 m²",
+    "rooms": "2 pièces",
+    "bedrooms": "1 chambre",
+    "description": "Cœur du Brusc. Bel appartement de type 2 + coin nuit dans une petite résidence sécurisée au calme, proche port et commerces.",
+    "image": "property5.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Appartement T3 - SANARY",
+    "price": "339 000 €",
+    "area": "80 m²",
+    "rooms": "3 pièces",
+    "bedrooms": "2 chambres",
+    "description": "Urgent! Sanary T3/4 vue mer, dernier étage neuf. Appartement traversant exposé sud, idéal à visiter rapidement.",
+    "image": "property3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Maison de plain pied - SANARY",
+    "price": "495 000 €",
+    "area": "100 m²",
+    "rooms": "4 pièces",
+    "bedrooms": "3 chambres",
+    "description": "Urgent! Sanary maison T4 de plain pied avec jardin arboré, idéalement placée proche commerces et centre ville.",
+    "image": "property2.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Maison de plain pied - SIX FOURS LES PLAGES",
+    "price": "595 000 €",
+    "area": "105 m²",
+    "rooms": "4 pièces",
+    "bedrooms": "3 chambres",
+    "description": "Six Fours Les Plages, réelle affaire ! Maison T4 indépendante de plain pied sur terrain plat d'environ 600 m².",
+    "image": "property2.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Garage - SANARY",
+    "price": "N.C.",
+    "area": "12 m²",
+    "rooms": "0",
+    "bedrooms": "0",
+    "description": "Exclusivité MG IMMO Sanary : grand garage fermé avec mezzanine à vendre à 10 mn à pied du centre‑ville dans une résidence calme.",
+    "image": "property4.jpg"
+  }
+]

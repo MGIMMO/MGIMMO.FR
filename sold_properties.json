@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Maison provençale vendue – Sanary‑sur‑Mer",
+    "price": "Vendu",
+    "area": "90 m²",
+    "rooms": "4 pièces",
+    "bedrooms": "3 chambres",
+    "description": "Cette charmante maison provençale proche du centre de Sanary a été vendue par nos soins. Idéalement située à deux pas du port.",
+    "image": "sold1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Appartement moderne vendu – Six‑Fours",
+    "price": "Vendu",
+    "area": "65 m²",
+    "rooms": "3 pièces",
+    "bedrooms": "2 chambres",
+    "description": "Bel appartement moderne avec balcon situé à Six‑Fours‑les‑Plages. Appartement lumineux désormais vendu.",
+    "image": "sold2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Garage vendu – Sanary‑sur‑Mer",
+    "price": "Vendu",
+    "area": "12 m²",
+    "rooms": "0",
+    "bedrooms": "0",
+    "description": "Grand garage fermé avec mezzanine vendu rapidement grâce à MG IMMO 83.",
+    "image": "sold3.jpg"
+  }
+]
